@@ -11,9 +11,9 @@ This research investigates whether routinely available lifestyle information imp
 
 The study uses data from 8,024 adults in the 2017–March 2020 pre-pandemic National Health and Nutrition Examination Survey (NHANES).
 
-**Publication:** Machine Learning for Health (ML4H) 2026 Findings Track.
+**Publication:** Machine Learning for Health (ML4H) 2026 Findings Track. Preprint available on arXiv (arXiv:2611.19302).
 
-**Links:** [Paper (OpenReview)](https://openreview.net/forum?id=BW9QSU8cTo) · [GitHub Repository](https://github.com/urielbenymon/nhanes-lifestyle-hypertension)
+**Links:** [arXiv](https://arxiv.org/abs/2611.19302) · [Paper (OpenReview)](https://openreview.net/forum?id=BW9QSU8cTo) · [GitHub Repository](https://github.com/urielbenymon/nhanes-lifestyle-hypertension)
 
 ## Methodology
 

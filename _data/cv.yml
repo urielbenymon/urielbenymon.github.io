@@ -15,6 +15,14 @@ cv:
         start_date: 2024-09
         end_date: 2027-05
 
+      - institution: University of Helsinki
+        area: Python Programming MOOC
+        degree: Open University Studies
+        start_date: 2025-06
+        end_date: 2025-10
+        highlights:
+          - "10 ECTS credits"
+
       - institution: Spartanburg Community College
         area: Engineering Track
         degree: Associate of Science
@@ -24,8 +32,14 @@ cv:
           - Graduate with Honors
 
     Publications:
+      - title: "Modeling Bilingual Learning Through LLM Training: A Critical-Period Exploration"
+        publisher: "arXiv preprint, arXiv:2611.32997 [cs.CL]"
+        date: "2026"
+        url: "https://arxiv.org/abs/2611.32997"
+        summary: "Uriel Benymon, Tristan Whipps, Armita Ghobadi."
+
       - title: "Does Lifestyle Information Improve Hypertension Prediction? A Leakage-Controlled Evaluation on NHANES"
-        publisher: "ML4H 2026, Findings Track"
+        publisher: "ML4H 2026, Findings Track; arXiv:2611.19302 [cs.LG]"
         date: "2026"
         url: "https://openreview.net/forum?id=BW9QSU8cTo"
         summary: "Uriel Benymon."
@@ -78,6 +92,20 @@ cv:
             operations to explore performance trade-offs.
 
     Independent Research Projects:
+      - bullet: |-
+          **Lead Author | Bilingual Critical-Period Modeling Study**
+          (August 2026 – November 2026).
+          Principal Investigator: Professor Armita Ghobadi.
+
+          - Modeled critical-period effects in second-language learning
+            by training a two-layer GPT-2 model on English and then
+            German or Finnish, using sequential training and Elastic
+            Weight Consolidation (EWC).
+          - Built a layer-wise representational-similarity analysis of
+            hidden states, finding that EWC reduced Fisher-weighted
+            parameter drift by about 6% but changed transformer-layer
+            similarity by less than .001.
+
       - bullet: |-
           **Project Lead | System-Prompt Invariance for LLM-as-Judge Study**
           (January 2026 – August 2026).
