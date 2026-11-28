@@ -10,6 +10,10 @@ nav_order: 1
 .post-header h1.post-title {
   color: var(--global-theme-color);
 }
+
+.publications h2.bibliography {
+  display: none;
+}
 </style>
 
 ## Research Papers
